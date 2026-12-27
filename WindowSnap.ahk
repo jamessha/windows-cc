@@ -2,18 +2,20 @@
 #SingleInstance Force
 
 ; ---------------------------------------------------------------------------
-; Win+Left   -> left 60%   (0% -> 60%)
-; Win+Right  -> right 60%  (40% -> 100%)
-; Win+Up     -> centered 50% (25% -> 75%)
+; Right Ctrl+Left   -> left 60%   (0% -> 60%)
+; Right Ctrl+Right  -> right 60%  (40% -> 100%)
+; Right Ctrl+Up     -> centered 50% (25% -> 75%)
+;
+; "Right Ctrl" is the left Win key once it has been remapped (see README).
 ;
 ; Snaps within whichever monitor the window is currently on, respects the
 ; taskbar, and compensates for the invisible resize border Windows puts
 ; around most windows (without that, snapped edges sit ~7px off).
 ; ---------------------------------------------------------------------------
 
-#Left::Snap(0.00, 0.60)
-#Right::Snap(0.40, 1.00)
-#Up::Snap(0.25, 0.75)
+>^Left::Snap(0.00, 0.60)
+>^Right::Snap(0.40, 1.00)
+>^Up::Snap(0.25, 0.75)
 
 Snap(fromFrac, toFrac) {
     hwnd := WinExist("A")
