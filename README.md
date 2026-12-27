@@ -7,7 +7,7 @@ remap that puts Ctrl where Cmd sits, plus three small AutoHotkey v2 scripts:
 | --- | --- |
 | [`VirtualDesktopHotkeys.ahk`](VirtualDesktopHotkeys.ahk) | `Cmd`+`1`..`6` jump straight to that virtual desktop |
 | [`WindowSnap.ahk`](WindowSnap.ahk) | `Cmd`+`←`/`→`/`↑` snap the active window to fixed fractions of the screen |
-| [`MacKeys.ahk`](MacKeys.ahk) | `Left Ctrl`+`A`/`E` for start/end of line, `Left Ctrl`+`Cmd`+`Q` to lock |
+| [`MacKeys.ahk`](MacKeys.ahk) | `Left Ctrl`+`A`/`E` for start/end of line, `Left Ctrl`+`Cmd`+`Q` to lock, `Cmd`+`Space` to search |
 
 `Cmd` here is the left Win key after the [remap](#remap-the-left-win-key).
 
@@ -175,9 +175,11 @@ what macOS does differently between Ctrl and Cmd:
 | `Left Ctrl`+`A` | `Home` (start of line) |
 | `Left Ctrl`+`E` | `End` (end of line) |
 | `Left Ctrl`+`Cmd`+`Q` | Lock the screen |
+| `Cmd`+`Space` | Open Windows Search, like Spotlight |
 
 **Overrides:** `Left Ctrl`+`A` is no longer select-all in any app; use `Cmd`+`A`.
 If you use `Ctrl`+`A` as a tmux or screen prefix, press it with `Cmd` instead.
+`Ctrl`+`Space` is autocomplete in many editors; `Left Ctrl`+`Space` still is.
 
 ### How it works
 

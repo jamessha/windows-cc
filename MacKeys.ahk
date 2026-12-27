@@ -10,6 +10,7 @@
 ;   Left Ctrl+A            -> Home (start of line)
 ;   Left Ctrl+E            -> End  (end of line)
 ;   Left Ctrl+Right Ctrl+Q -> lock, i.e. Ctrl+Cmd+Q as on macOS
+;   Right Ctrl+Space       -> Windows Search, like Cmd+Space for Spotlight
 ;
 ; "<^" is Left Ctrl and ">^" is Right Ctrl. Only the left one is bound for the
 ; line keys, so select-all is still Ctrl+A from the Cmd position.
@@ -20,6 +21,9 @@
 ; back afterwards if it is still physically held, so repeats keep working.
 <^a::Send "{Home}"
 <^e::Send "{End}"
+
+; Plain Send again, so the held Ctrl is lifted and this arrives as just Win+S.
+>^Space::Send "#s"
 
 <^>^q::LockScreen()
 
