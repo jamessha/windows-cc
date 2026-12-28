@@ -60,6 +60,9 @@ and point the shortcut at:
 "C:\Program Files\AutoHotkey\v2\AutoHotkey64.exe" "<path>\WindowsCC.ahk"
 ```
 
+To give a shortcut the same keycap icon as the tray, point it at
+[`WindowsCC.ico`](WindowsCC.ico) under Properties → **Change Icon**.
+
 Because the shortcut references the scripts by path, edits take effect on next
 login without touching it. After editing, right-click the tray icon → **Reload**.
 

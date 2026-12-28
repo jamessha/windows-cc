@@ -13,5 +13,6 @@
 #Include %A_ScriptDir%\WindowSnap.ahk
 #Include %A_ScriptDir%\MacKeys.ahk
 
+try TraySetIcon A_ScriptDir "\WindowsCC.ico"   ; keeps the default icon if the file is missing
 A_IconTip := "windows-cc — virtual desktops, window snapping, Mac keys"
 A_TrayMenu.Insert("1&", "Reload", (*) => Reload())
